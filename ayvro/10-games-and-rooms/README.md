@@ -1,0 +1,51 @@
+# Solo decks, game guides, host lobby and TV QR layout
+
+Captured 42 screenshots in GitHub. Click the filenames to inspect evidence.
+
+- [07-games.jpg](screenshots/07-games.jpg)
+- [18-room-games.jpg](screenshots/18-room-games.jpg)
+- [19-mafia.jpg](screenshots/19-mafia.jpg)
+- [44-game-table-talk.jpg](screenshots/44-game-table-talk.jpg)
+- [45-game-house-party.jpg](screenshots/45-game-house-party.jpg)
+- [46-game-fuse.jpg](screenshots/46-game-fuse.jpg)
+- [47-game-desi-global.jpg](screenshots/47-game-desi-global.jpg)
+- [48-game-this-or-that.jpg](screenshots/48-game-this-or-that.jpg)
+- [49-game-plans.jpg](screenshots/49-game-plans.jpg)
+- [50-game-diwali.jpg](screenshots/50-game-diwali.jpg)
+- [51-game-undercover.jpg](screenshots/51-game-undercover.jpg)
+- [52-game-spymaster.jpg](screenshots/52-game-spymaster.jpg)
+- [53-game-bluff.jpg](screenshots/53-game-bluff.jpg)
+- [54-room-bowlit.jpg](screenshots/54-room-bowlit.jpg)
+- [55-room-word.jpg](screenshots/55-room-word.jpg)
+- [56-room-flags.jpg](screenshots/56-room-flags.jpg)
+- [57-room-likely.jpg](screenshots/57-room-likely.jpg)
+- [58-room-swing.jpg](screenshots/58-room-swing.jpg)
+- [59-room-dial.jpg](screenshots/59-room-dial.jpg)
+- [60-room-thisorthat.jpg](screenshots/60-room-thisorthat.jpg)
+- [61-room-realfake.jpg](screenshots/61-room-realfake.jpg)
+- [62-room-nearmiss.jpg](screenshots/62-room-nearmiss.jpg)
+- [63-room-year.jpg](screenshots/63-room-year.jpg)
+- [64-room-corners.jpg](screenshots/64-room-corners.jpg)
+- [65-room-lineup.jpg](screenshots/65-room-lineup.jpg)
+- [66-room-truths.jpg](screenshots/66-room-truths.jpg)
+- [68-room-ladder.jpg](screenshots/68-room-ladder.jpg)
+- [69-room-walk.jpg](screenshots/69-room-walk.jpg)
+- [70-room-speed.jpg](screenshots/70-room-speed.jpg)
+- [71-room-floor.jpg](screenshots/71-room-floor.jpg)
+- [72-room-throne.jpg](screenshots/72-room-throne.jpg)
+- [73-room-roulette.jpg](screenshots/73-room-roulette.jpg)
+- [74-room-pitch.jpg](screenshots/74-room-pitch.jpg)
+- [75-room-court.jpg](screenshots/75-room-court.jpg)
+- [76-room-wrongroom.jpg](screenshots/76-room-wrongroom.jpg)
+- [77-room-wink.jpg](screenshots/77-room-wink.jpg)
+- [78-room-heist.jpg](screenshots/78-room-heist.jpg)
+- [79-room-sayit.jpg](screenshots/79-room-sayit.jpg)
+- [80-room-longnight.jpg](screenshots/80-room-longnight.jpg)
+- [game-live-01-host-lobby.jpg](screenshots/game-live-01-host-lobby.jpg)
+- [game-live-02-host-controls.jpg](screenshots/game-live-02-host-controls.jpg)
+- [game-live-03-tv-lobby.jpg](screenshots/game-live-03-tv-lobby.jpg)
+
+## Game QR workflow
+Games → Room games → Word on the table → open room → host lobby (one host, four additional players required) → host controls → TV screen. A room was created for this audit. The join QR and room code were displayed on both lobby and TV; active QR, room code and identity masked in the images. An independent device/player is needed to verify QR scanning/joining and a full game. No invitations were sent, no additional person joined, and room closure could not be confirmed. This is a game join QR, not a payment QR.
+
+One additional game screenshot is retained only in the private ZIP, not uploaded here.
