@@ -1,3 +1,3 @@
 # 11-blog-and-guides
 
-Mobile reference category. Target: 27 screenshots. Filenames start with `signed-out--` or `signed-in--`. Private member originals are excluded. See [archive notes](../README.md).
+**Verified complete:** 27 screenshots and 0 sampled silent videos. Filenames start with `signed-out--` or `signed-in--`. Private member originals are excluded. See [archive notes](../README.md).

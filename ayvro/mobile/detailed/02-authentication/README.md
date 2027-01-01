@@ -1,3 +1,3 @@
 # 02-authentication
 
-Mobile reference category. Target: 5 screenshots. Filenames start with `signed-out--` or `signed-in--`. Private member originals are excluded. See [archive notes](../README.md).
+**Verified complete:** 5 screenshots and 0 sampled silent videos. Filenames start with `signed-out--` or `signed-in--`. Private member originals are excluded. See [archive notes](../README.md).

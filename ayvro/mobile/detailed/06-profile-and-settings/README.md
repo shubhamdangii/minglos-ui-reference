@@ -1,3 +1,3 @@
 # 06-profile-and-settings
 
-Mobile reference category. Target: 3 screenshots. Filenames start with `signed-out--` or `signed-in--`. Private member originals are excluded. See [archive notes](../README.md).
+**Verified complete:** 3 screenshots and 0 sampled silent videos. Filenames start with `signed-out--` or `signed-in--`. Private member originals are excluded. See [archive notes](../README.md).
