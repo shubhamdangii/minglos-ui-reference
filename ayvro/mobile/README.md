@@ -1,5 +1,8 @@
 # Ayvro mobile UI/UX reference
 
-Captured January 1, 2027 at a 391 × 844 CSS-pixel responsive browser viewport, not a physical phone or native iOS/Android browser emulation.
+Captured January 1, 2027 at a 391 × 844 CSS-pixel responsive browser viewport. This is not a physical iPhone/Android capture or native Safari/Chrome mobile device emulation.
 
-This initial batch contains 13 screenshots. Additional guest reference captures are being prepared separately. Signed-in profile, settings and plans are redacted; private account originals are not published to this public repository. Research references only; the existing desktop collection is unchanged.
+- [Signed-out screens](signed-out/): 31 guest images covering home, menu, login, account gates, city selection, Discover, events, request plan, games and other public pages.
+- [Signed-in screens](signed-in/): 9 member screen viewports. Account identity and private content have been redacted from profile, settings and plans. Unredacted member captures remain private and are not published.
+
+Some long pages are viewport-only; the past-events long-page capture failed and Ask Ayvro redirects to WhatsApp. Carousel interaction is shown through sampled stills rather than a native recording. This is a representative collection of major flows, not exhaustive coverage of every event or every account state. Desktop references remain unchanged.
