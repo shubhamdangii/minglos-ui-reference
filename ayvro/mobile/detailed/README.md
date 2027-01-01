@@ -1,10 +1,4 @@
-# Ayvro detailed mobile UI/UX reference
 
-Captured January 1–2, 2027. This archive expands the original mobile collection and follows the desktop categories.
-
-Images are captured from actual website states in a responsive browser viewport (approximately 391 × 844 CSS pixels, raster dimensions can vary). These are not physical iPhone Safari or Android device captures. Video files are silent sampled interaction sequences in AVI (MJPEG), not continuous screen recordings. Filenames identify signed-out and signed-in states. Original screenshots containing names, photos, account/contact details, referral links and account-specific past history are not included in this public repository. Existing redacted profile references are copied here for category navigation. No bookings, payments, votes, ideas, OTPs or live room sessions were submitted.
-
-## Categories
 
 - [01-homepage](01-homepage/) — target 33 screenshots, 4 sampled videos
 - [02-authentication](02-authentication/) — target 5 screenshots
@@ -19,4 +13,4 @@ Images are captured from actual website states in a responsive browser viewport 
 - [11-blog-and-guides](11-blog-and-guides/) — target 27 screenshots
 - [12-other-pages](12-other-pages/) — target 5 screenshots
 
-This archive is populated category by category. The existing 40 screenshot mobile sample and desktop collection remain unchanged.
+
